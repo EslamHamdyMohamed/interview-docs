@@ -17,7 +17,14 @@ Interview questions for senior backend roles (5+ years), with answers written th
 | 9 | [Databases & Database Internals](part-9-database-internals.md) | 20 |
 | 10 | [Messaging Systems & Event-Driven Architecture](part-10-messaging-and-event-driven-architecture.md) | 20 |
 | 11 | [API Design & Backend Communication](part-11-api-design-and-backend-communication.md) | 20 |
-| | **Total** | **145** |
+| 12 | [Software Engineering, Testing & Code Quality](part-12-software-engineering-testing-and-code-quality.md) | 18 |
+| 13 | [Application Security & Secure Backend Development](part-13-application-security.md) | 20 |
+| 14 | [System Design & Architecture Interviews](part-14-system-design-and-architecture-interviews.md) | 18 |
+| 15 | [Scalability, Reliability & High Availability](part-15-scalability-reliability-and-high-availability.md) | 20 |
+| 16 | [DevOps, Cloud, Docker & Kubernetes](part-16-devops-cloud-docker-and-kubernetes.md) | 22 |
+| 17 | [Observability, Monitoring & Incident Management](part-17-observability-monitoring-and-incident-management.md) | 21 |
+| 18 | [Production Engineering & Troubleshooting](part-18-production-engineering-and-troubleshooting.md) | 18 |
+| | **Total** | **282** |
 
 For Go-specific questions, see the [Golang guide](../Golang/part-1-go-fundamentals.md).
 

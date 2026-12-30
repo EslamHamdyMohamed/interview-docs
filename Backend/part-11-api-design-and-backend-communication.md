@@ -1528,3 +1528,7 @@ Try answering these without looking back.
 13. WebSockets vs SSE?
 14. What responsibilities belong in an API Gateway?
 15. How do you prevent BOLA in a multi-tenant application?
+
+---
+
+**Next:** [Part 12 — Software Engineering, Testing & Code Quality](part-12-software-engineering-testing-and-code-quality.md)
